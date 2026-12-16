@@ -1,0 +1,9 @@
+{
+  "name": "daftar-tugas-crud",
+  "version": "1.0.0",
+  "description": "Aplikasi CRUD sederhana daftar tugas dan link dengan SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
